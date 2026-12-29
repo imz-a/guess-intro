@@ -123,7 +123,6 @@
     queue: [], idx: 0, score: 0, combo: 0, maxCombo: 0, results: [], q: null
   };
   var activeResultFile = null;
-  var preloadPool = [];
 
   /* ---------------- 音频 ---------------- */
   var audio = new Audio();
@@ -313,15 +312,15 @@
     }
   }
 
+  var preloadMap = {};
   function preloadNext() {
-    preloadPool = [];
     for (var i = 1; i <= 2; i++) {
       var s = state.queue[state.idx + i];
-      if (!s) break;
+      if (!s || preloadMap[s.file]) continue;
       var a = new Audio();
       a.preload = 'auto';
       a.src = s.file;
-      preloadPool.push(a);
+      preloadMap[s.file] = a;
     }
   }
 
