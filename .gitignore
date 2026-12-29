@@ -1,0 +1,3 @@
+tools/shots/
+tools/*.log
+tools/e2e*.js

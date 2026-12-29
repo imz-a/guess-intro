@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>耳熟 · 听前奏猜歌</title>
+<meta name="description" content="听一段前奏，猜出这是哪首歌。纯输入作答，没有选项。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2397C9B0'/%3E%3Cpath d='M24 38c0-8 4-16 9-16s9 6 9 14-5 12-9 12' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='27' cy='38' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <!-- 背景装饰 -->
+    <div class="bg">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+      <span class="blob b3"></span>
+      <span class="grain"></span>
+    </div>
+
+    <!-- ============ 首页 ============ -->
+    <section class="screen" id="screen-home">
+      <header class="home-top">
+        <div class="brand small">
+          <span class="brand-dot"></span>
+          <span>耳熟</span>
+        </div>
+        <div class="best-chip" id="best-chip" hidden>
+          最高分 <b id="best-score">0</b>
+        </div>
+      </header>
+
+      <div class="home-main">
+        <div class="home-left">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            EAR TEST · 听前奏猜歌
+          </div>
+          <h1 class="wordmark">
+            耳<span class="accent">熟</span>
+          </h1>
+          <p class="tagline">听一段前奏，猜出这是哪首歌。<br>没有选项，全凭你的耳朵。</p>
+
+          <div class="meta-row">
+            <span class="meta-pill"><i class="dot mint"></i>曲库 <b id="pool-count">90</b> 首</span>
+            <span class="meta-pill"><i class="dot sky"></i>每局随机 <b>15</b> 题</span>
+            <span class="meta-pill"><i class="dot peach"></i>纯输入作答</span>
+          </div>
+
+          <div class="home-actions">
+            <button class="btn primary big" id="btn-start" type="button">
+              开始挑战
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <p class="home-note">听到主歌也可能听到副歌 · 片段约 12 秒 · 答不出可以点提示</p>
+        </div>
+
+        <!-- 装饰唱片 -->
+        <div class="home-art" aria-hidden="true">
+          <div class="disc-shadow"></div>
+          <div class="disc">
+            <div class="disc-rings"></div>
+            <div class="disc-label">
+              <div class="eq mini idle">
+                <i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+          <div class="float-tag t1">♪ 周杰伦</div>
+          <div class="float-tag t2">♪ 林俊杰</div>
+          <div class="float-tag t3">♪ 陈奕迅</div>
+          <div class="float-tag t4">♪ 五月天</div>
+        </div>
+      </div>
+
+      <footer class="home-foot">
+        <span>怎么玩</span>
+        <span>① 听前奏</span>
+        <span>② 输歌名回车</span>
+        <span>③ 每题 3 次机会</span>
+        <span>④ 15 题一局</span>
+      </footer>
+    </section>
+
+    <!-- ============ 答题页 ============ -->
+    <section class="screen hidden" id="screen-game">
+      <header class="game-top">
+        <div class="brand small">
+          <span class="brand-dot"></span>
+          <span>耳熟</span>
+        </div>
+        <div class="progress" id="progress" aria-label="答题进度"></div>
+        <div class="score-wrap">
+          <div class="combo-chip" id="combo-chip" hidden>连击 <b id="combo-num">×2</b></div>
+          <div class="score-chip">得分 <b id="score-num">0</b></div>
+        </div>
+      </header>
+
+      <div class="game-card" id="game-card">
+        <!-- 左：播放区 -->
+        <div class="player-panel">
+          <div class="orb-wrap">
+            <svg class="ring" viewBox="0 0 240 240" aria-hidden="true">
+              <circle class="ring-track" cx="120" cy="120" r="112"/>
+              <circle class="ring-fill" id="ring-fill" cx="120" cy="120" r="112"/>
+            </svg>
+            <button class="orb" id="orb" type="button" aria-label="播放或暂停">
+              <span class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="orb-state" id="orb-state">点击播放</span>
+            </button>
+          </div>
+          <div class="clip-time"><b id="clip-cur">0:00</b> / <span id="clip-max">0:12</span></div>
+          <div class="player-btns">
+            <button class="btn ghost small" id="btn-replay" type="button">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+              重听
+            </button>
+            <button class="btn soft small" id="btn-extend" type="button">再听 8 秒 <em>−8</em></button>
+          </div>
+          <p class="player-tip" id="player-tip">戴上耳机，听得更清楚</p>
+        </div>
+
+        <!-- 右：作答区 -->
+        <div class="quiz-panel">
+          <div class="quiz-head">
+            <div class="q-index">第 <b id="q-now">1</b> <span>/ <span id="q-total">15</span> 题</span></div>
+            <div class="timer" id="timer">
+              <span class="timer-num" id="timer-num">40s</span>
+              <div class="timer-bar"><i id="timer-fill"></i></div>
+            </div>
+          </div>
+
+          <h2 class="q-title">这首歌叫什么？</h2>
+
+          <form class="guess-form" id="guess-form" autocomplete="off">
+            <input id="guess-input" type="text" placeholder="输入歌名，回车提交" maxlength="40"
+                   autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send">
+            <button class="btn primary" id="btn-submit" type="submit">提交</button>
+          </form>
+
+          <div class="msg" id="msg" role="status" aria-live="polite"></div>
+
+          <div class="hints">
+            <button class="hint-chip" data-level="1" type="button">提示 ① 歌手首字 <em>−10</em></button>
+            <button class="hint-chip" data-level="2" type="button">提示 ② 拼音首字母 <em>−15</em></button>
+            <button class="hint-chip" data-level="3" type="button">提示 ③ 发行年份 <em>−10</em></button>
+          </div>
+          <div class="hint-lines" id="hint-lines"></div>
+
+          <div class="rules-strip">
+            <span class="rules-dot"></span>
+            <span>答对 <b>+100</b>，用时、提示、延听、答错会扣分，连对有加分 · 每题 3 次机会</span>
+          </div>
+
+          <div class="chances">
+            <span>剩余机会</span>
+            <span class="chance-dots" id="chance-dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>
+          </div>
+        </div>
+
+        <!-- 判定浮层 -->
+        <div class="verdict" id="verdict" hidden>
+          <div class="verdict-inner">
+            <div class="verdict-icon" id="verdict-icon"></div>
+            <p class="verdict-kicker" id="verdict-kicker">答对了</p>
+            <h3 class="verdict-title" id="verdict-title">《晴天》</h3>
+            <p class="verdict-sub" id="verdict-sub">周杰伦 · 2003</p>
+            <p class="verdict-pts" id="verdict-pts">+104 分</p>
+            <p class="verdict-detail" id="verdict-detail"></p>
+            <button class="btn primary" id="btn-next" type="button">
+              下一题
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 结算页 ============ -->
+    <section class="screen hidden" id="screen-result">
+      <header class="game-top">
+        <div class="brand small">
+          <span class="brand-dot"></span>
+          <span>耳熟</span>
+        </div>
+        <div class="result-head-label">本局战报</div>
+        <div class="score-chip">得分 <b id="result-score-top">0</b></div>
+      </header>
+
+      <div class="result-card">
+        <div class="result-summary">
+          <p class="eyebrow-sm">TOTAL SCORE</p>
+          <div class="result-score" id="result-score">0</div>
+          <div class="rank-pill" id="rank-pill">资深听众</div>
+          <p class="rank-note" id="rank-note">耳朵挺灵。</p>
+
+          <div class="stat-grid">
+            <div class="stat"><span>答对</span><b id="stat-correct">0 / 15</b></div>
+            <div class="stat"><span>正确率</span><b id="stat-rate">0%</b></div>
+            <div class="stat"><span>最长连击</span><b id="stat-combo">×0</b></div>
+            <div class="stat"><span>平均用时</span><b id="stat-time">0.0s</b></div>
+          </div>
+
+          <div class="result-actions">
+            <button class="btn primary" id="btn-again" type="button">
+              再来一局
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </button>
+            <button class="btn ghost" id="btn-home" type="button">回到首页</button>
+          </div>
+        </div>
+
+        <div class="result-list-wrap">
+          <div class="result-list-head">
+            <span>逐题回顾</span>
+            <span class="muted">点右侧圆钮可以回听片段</span>
+          </div>
+          <div class="result-list" id="result-list"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="songs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

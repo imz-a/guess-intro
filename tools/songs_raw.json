@@ -1,0 +1,1307 @@
+[
+ {
+  "id": "s001",
+  "title": "晴天",
+  "aliases": [],
+  "artist": "周杰伦",
+  "album": "葉惠美",
+  "year": "2003",
+  "file": "audio/s001.m4a",
+  "bytes": 375889,
+  "matched": "周杰倫 / 晴天 / 葉惠美",
+  "ms": 269747
+ },
+ {
+  "id": "s002",
+  "title": "七里香",
+  "aliases": [],
+  "artist": "周杰伦",
+  "album": "七里香",
+  "year": "2004",
+  "file": "audio/s002.m4a",
+  "bytes": 375703,
+  "matched": "周杰倫 / 七里香 / 七里香",
+  "ms": 297200
+ },
+ {
+  "id": "s003",
+  "title": "稻香",
+  "aliases": [],
+  "artist": "周杰伦",
+  "album": "魔杰座",
+  "year": "2008",
+  "file": "audio/s003.m4a",
+  "bytes": 379882,
+  "matched": "周杰倫 / 稻香 / 魔杰座",
+  "ms": 223453
+ },
+ {
+  "id": "s004",
+  "title": "告白气球",
+  "aliases": [
+   "告白氣球"
+  ],
+  "artist": "周杰伦",
+  "album": "周杰倫的床邊故事",
+  "year": "2016",
+  "file": "audio/s004.m4a",
+  "bytes": 376514,
+  "matched": "周杰倫 / 告白氣球 / 周杰倫的床邊故事",
+  "ms": 215590
+ },
+ {
+  "id": "s005",
+  "title": "青花瓷",
+  "aliases": [],
+  "artist": "周杰伦",
+  "album": "我很忙",
+  "year": "2007",
+  "file": "audio/s005.m4a",
+  "bytes": 374796,
+  "matched": "周杰倫 / 青花瓷 / 我很忙",
+  "ms": 239347
+ },
+ {
+  "id": "s006",
+  "title": "简单爱",
+  "aliases": [
+   "簡單愛"
+  ],
+  "artist": "周杰伦",
+  "album": "范特西",
+  "year": "2001",
+  "file": "audio/s006.m4a",
+  "bytes": 377216,
+  "matched": "周杰倫 / 簡單愛 / 范特西",
+  "ms": 270987
+ },
+ {
+  "id": "s007",
+  "title": "夜曲",
+  "aliases": [],
+  "artist": "周杰伦",
+  "album": "11月的蕭邦",
+  "year": "2005",
+  "file": "audio/s007.m4a",
+  "bytes": 375275,
+  "matched": "周杰倫 / 夜曲 / 11月的蕭邦",
+  "ms": 228773
+ },
+ {
+  "id": "s008",
+  "title": "一路向北",
+  "aliases": [
+   "一路向北 (Bonus Track)"
+  ],
+  "artist": "周杰伦",
+  "album": "11月的蕭邦",
+  "year": "2005",
+  "file": "audio/s008.m4a",
+  "bytes": 374436,
+  "matched": "周杰倫 / 一路向北 (Bonus Track) / 11月的蕭邦",
+  "ms": 294240
+ },
+ {
+  "id": "s009",
+  "title": "明明就",
+  "aliases": [],
+  "artist": "周杰伦",
+  "album": "明明就 - Single",
+  "year": "2012",
+  "file": "audio/s009.m4a",
+  "bytes": 373175,
+  "matched": "周杰倫 / 明明就 / 明明就 - Single",
+  "ms": 258005
+ },
+ {
+  "id": "s010",
+  "title": "手写的从前",
+  "aliases": [
+   "手寫的從前"
+  ],
+  "artist": "周杰伦",
+  "album": "哎呦, 不錯哦",
+  "year": "2014",
+  "file": "audio/s010.m4a",
+  "bytes": 374748,
+  "matched": "周杰倫 / 手寫的從前 / 哎呦, 不錯哦",
+  "ms": 297564
+ },
+ {
+  "id": "s011",
+  "title": "江南",
+  "aliases": [],
+  "artist": "林俊杰",
+  "album": "第二天堂(江南)",
+  "year": "2004",
+  "file": "audio/s011.m4a",
+  "bytes": 375692,
+  "matched": "林俊傑 / 江南 / 第二天堂(江南)",
+  "ms": 267947
+ },
+ {
+  "id": "s012",
+  "title": "曹操",
+  "aliases": [],
+  "artist": "林俊杰",
+  "album": "曹操",
+  "year": "2006",
+  "file": "audio/s012.m4a",
+  "bytes": 372592,
+  "matched": "林俊傑 / 曹操 / 曹操",
+  "ms": 242000
+ },
+ {
+  "id": "s013",
+  "title": "小酒窝",
+  "aliases": [
+   "小酒窩",
+   "小酒窩 (feat. 蔡卓妍)"
+  ],
+  "artist": "林俊杰",
+  "album": "JJ陸",
+  "year": "2008",
+  "file": "audio/s013.m4a",
+  "bytes": 373244,
+  "matched": "林俊傑 / 小酒窩 (feat. 蔡卓妍) / JJ陸",
+  "ms": 216024
+ },
+ {
+  "id": "s014",
+  "title": "修炼爱情",
+  "aliases": [
+   "修煉愛情"
+  ],
+  "artist": "林俊杰",
+  "album": "因你 而在",
+  "year": "2013",
+  "file": "audio/s014.m4a",
+  "bytes": 373780,
+  "matched": "林俊傑 / 修煉愛情 / 因你 而在",
+  "ms": 287000
+ },
+ {
+  "id": "s015",
+  "title": "可惜没如果",
+  "aliases": [
+   "可惜沒如果"
+  ],
+  "artist": "林俊杰",
+  "album": "新地球",
+  "year": "2014",
+  "file": "audio/s015.m4a",
+  "bytes": 372525,
+  "matched": "林俊傑 / 可惜沒如果 / 新地球",
+  "ms": 298293
+ },
+ {
+  "id": "s016",
+  "title": "关键词",
+  "aliases": [
+   "關鍵詞"
+  ],
+  "artist": "林俊杰",
+  "album": "和自己對話",
+  "year": "2015",
+  "file": "audio/s016.m4a",
+  "bytes": 373659,
+  "matched": "林俊傑 / 關鍵詞 / 和自己對話",
+  "ms": 207814
+ },
+ {
+  "id": "s017",
+  "title": "那些你很冒险的梦",
+  "aliases": [
+   "那些你很冒險的夢"
+  ],
+  "artist": "林俊杰",
+  "album": "學不會",
+  "year": "2011",
+  "file": "audio/s017.m4a",
+  "bytes": 374297,
+  "matched": "林俊傑 / 那些你很冒險的夢 / 學不會",
+  "ms": 244470
+ },
+ {
+  "id": "s018",
+  "title": "交换余生",
+  "aliases": [
+   "交換餘生"
+  ],
+  "artist": "林俊杰",
+  "album": "倖存者 - EP",
+  "year": "2020",
+  "file": "audio/s018.m4a",
+  "bytes": 373518,
+  "matched": "林俊傑 / 交換餘生 / 倖存者 - EP",
+  "ms": 276339
+ },
+ {
+  "id": "s019",
+  "title": "醉赤壁",
+  "aliases": [],
+  "artist": "林俊杰",
+  "album": "JJ陸",
+  "year": "2008",
+  "file": "audio/s019.m4a",
+  "bytes": 375305,
+  "matched": "林俊傑 / 醉赤壁 / JJ陸",
+  "ms": 281534
+ },
+ {
+  "id": "s020",
+  "title": "她说",
+  "aliases": [
+   "她說"
+  ],
+  "artist": "林俊杰",
+  "album": "她說",
+  "year": "2010",
+  "file": "audio/s020.m4a",
+  "bytes": 373160,
+  "matched": "林俊傑 / 她說 / 她說",
+  "ms": 318511
+ },
+ {
+  "id": "s021",
+  "title": "十年",
+  "aliases": [],
+  "artist": "陈奕迅",
+  "album": "黑.白.灰",
+  "year": "2003",
+  "file": "audio/s021.m4a",
+  "bytes": 374120,
+  "matched": "陳奕迅 / 十年 / 黑.白.灰",
+  "ms": 205424
+ },
+ {
+  "id": "s022",
+  "title": "富士山下",
+  "aliases": [],
+  "artist": "陈奕迅",
+  "album": "What's Going On...?",
+  "year": "2006",
+  "file": "audio/s022.m4a",
+  "bytes": 375120,
+  "matched": "陳奕迅 / 富士山下 / What's Going On...?",
+  "ms": 259133
+ },
+ {
+  "id": "s023",
+  "title": "爱情转移",
+  "aliases": [
+   "愛情轉移",
+   "愛情轉移 (國)"
+  ],
+  "artist": "陈奕迅",
+  "album": "The 1st Eleven Years 然後呢?",
+  "year": "2007",
+  "file": "audio/s023.m4a",
+  "bytes": 373342,
+  "matched": "陳奕迅 / 愛情轉移 (國) / The 1st Eleven Years 然後呢?",
+  "ms": 262000
+ },
+ {
+  "id": "s024",
+  "title": "孤勇者",
+  "aliases": [
+   "孤勇者 (《英雄聯盟:雙城之戰》動畫劇集中文主題曲)"
+  ],
+  "artist": "陈奕迅",
+  "album": "孤勇者 (《英雄聯盟:雙城之戰》動畫劇集中文主題曲) - Single",
+  "year": "2021",
+  "file": "audio/s024.m4a",
+  "bytes": 374477,
+  "matched": "陳奕迅 / 孤勇者 (《英雄聯盟:雙城之戰》動畫劇集中文主題曲) / 孤勇者 (《英雄聯盟:雙城之戰》動畫劇集中文主題曲) - Single",
+  "ms": 256000
+ },
+ {
+  "id": "s025",
+  "title": "K歌之王",
+  "aliases": [],
+  "artist": "陈奕迅",
+  "album": "打得火熱",
+  "year": "2000",
+  "file": "audio/s025.m4a",
+  "bytes": 373412,
+  "matched": "陳奕迅 / K歌之王 / 打得火熱",
+  "ms": 222351
+ },
+ {
+  "id": "s026",
+  "title": "淘汰",
+  "aliases": [
+   "淘汰 (國)"
+  ],
+  "artist": "陈奕迅",
+  "album": "The 1st Eleven Years 然後呢?",
+  "year": "2007",
+  "file": "audio/s026.m4a",
+  "bytes": 373584,
+  "matched": "陳奕迅 / 淘汰 (國) / The 1st Eleven Years 然後呢?",
+  "ms": 284987
+ },
+ {
+  "id": "s027",
+  "title": "红玫瑰",
+  "aliases": [
+   "紅玫瑰",
+   "紅玫瑰 (國)"
+  ],
+  "artist": "陈奕迅",
+  "album": "認了吧 (Hong Kong Version)",
+  "year": "2007",
+  "file": "audio/s027.m4a",
+  "bytes": 372920,
+  "matched": "陳奕迅 / 紅玫瑰 (國) / 認了吧 (Hong Kong Version)",
+  "ms": 238147
+ },
+ {
+  "id": "s028",
+  "title": "倔强",
+  "aliases": [
+   "倔強"
+  ],
+  "artist": "五月天",
+  "album": "神的孩子都在跳舞",
+  "year": "2004",
+  "file": "audio/s028.m4a",
+  "bytes": 374319,
+  "matched": "五月天 / 倔強 / 神的孩子都在跳舞",
+  "ms": 261560
+ },
+ {
+  "id": "s029",
+  "title": "突然好想你",
+  "aliases": [],
+  "artist": "五月天",
+  "album": "後 青春期的詩",
+  "year": "2008",
+  "file": "audio/s029.m4a",
+  "bytes": 374073,
+  "matched": "五月天 / 突然好想你 / 後 青春期的詩",
+  "ms": 265867
+ },
+ {
+  "id": "s030",
+  "title": "知足",
+  "aliases": [],
+  "artist": "五月天",
+  "album": "知足 just my pride 最真傑作選",
+  "year": "2005",
+  "file": "audio/s030.m4a",
+  "bytes": 373324,
+  "matched": "五月天 / 知足 / 知足 just my pride 最真傑作選",
+  "ms": 256627
+ },
+ {
+  "id": "s031",
+  "title": "恋爱ING",
+  "aliases": [
+   "戀愛ING",
+   "戀愛ing"
+  ],
+  "artist": "五月天",
+  "album": "知足 just my pride 最真傑作選",
+  "year": "2005",
+  "file": "audio/s031.m4a",
+  "bytes": 374190,
+  "matched": "五月天 / 戀愛ing / 知足 just my pride 最真傑作選",
+  "ms": 169333
+ },
+ {
+  "id": "s032",
+  "title": "伤心的人别听慢歌",
+  "aliases": [
+   "傷心的人別聽慢歌",
+   "傷心的人別聽慢歌 (貫徹快樂)"
+  ],
+  "artist": "五月天",
+  "album": "步步自選作品輯 1999-2013",
+  "year": "2013",
+  "file": "audio/s032.m4a",
+  "bytes": 374687,
+  "matched": "五月天 / 傷心的人別聽慢歌 (貫徹快樂) / 步步自選作品輯 1999-2013",
+  "ms": 213773
+ },
+ {
+  "id": "s033",
+  "title": "光年之外",
+  "aliases": [
+   "光年之外 (電影《Passengers》中國區主題曲)"
+  ],
+  "artist": "邓紫棋",
+  "album": "光年之外 (電影《Passengers》中國區主題曲) - Single",
+  "year": "2016",
+  "file": "audio/s033.m4a",
+  "bytes": 375244,
+  "matched": "鄧紫棋 / 光年之外 (電影《Passengers》中國區主題曲) / 光年之外 (電影《Passengers》中國區主題曲) - Single",
+  "ms": 235505
+ },
+ {
+  "id": "s034",
+  "title": "泡沫",
+  "aliases": [],
+  "artist": "邓紫棋",
+  "album": "Xposed",
+  "year": "2012",
+  "file": "audio/s034.m4a",
+  "bytes": 373503,
+  "matched": "鄧紫棋 / 泡沫 / Xposed",
+  "ms": 258866
+ },
+ {
+  "id": "s035",
+  "title": "倒数",
+  "aliases": [
+   "倒數"
+  ],
+  "artist": "邓紫棋",
+  "album": "另一個童話 - Single",
+  "year": "2018",
+  "file": "audio/s035.m4a",
+  "bytes": 375020,
+  "matched": "鄧紫棋 / 倒數 / 另一個童話 - Single",
+  "ms": 229338
+ },
+ {
+  "id": "s036",
+  "title": "来自天堂的魔鬼",
+  "aliases": [
+   "來自天堂的魔鬼"
+  ],
+  "artist": "邓紫棋",
+  "album": "來自天堂的魔鬼 - Single",
+  "year": "2015",
+  "file": "audio/s036.m4a",
+  "bytes": 372411,
+  "matched": "鄧紫棋 / 來自天堂的魔鬼 / 來自天堂的魔鬼 - Single",
+  "ms": 245506
+ },
+ {
+  "id": "s037",
+  "title": "多远都要在一起",
+  "aliases": [
+   "多遠都要在一起"
+  ],
+  "artist": "邓紫棋",
+  "album": "新的心跳",
+  "year": "2015",
+  "file": "audio/s037.m4a",
+  "bytes": 373743,
+  "matched": "鄧紫棋 / 多遠都要在一起 / 新的心跳",
+  "ms": 216882
+ },
+ {
+  "id": "s038",
+  "title": "句号",
+  "aliases": [
+   "句號"
+  ],
+  "artist": "邓紫棋",
+  "album": "摩天動物園",
+  "year": "2019",
+  "file": "audio/s038.m4a",
+  "bytes": 373939,
+  "matched": "鄧紫棋 / 句號 / 摩天動物園",
+  "ms": 235632
+ },
+ {
+  "id": "s039",
+  "title": "认真的雪",
+  "aliases": [
+   "認真的雪"
+  ],
+  "artist": "薛之谦",
+  "album": "薛之謙",
+  "year": "2006",
+  "file": "audio/s039.m4a",
+  "bytes": 376005,
+  "matched": "薛之謙 / 認真的雪 / 薛之謙",
+  "ms": 261347
+ },
+ {
+  "id": "s040",
+  "title": "天外来物",
+  "aliases": [
+   "天外來物"
+  ],
+  "artist": "薛之谦",
+  "album": "天外來物",
+  "year": "2020",
+  "file": "audio/s040.m4a",
+  "bytes": 374170,
+  "matched": "薛之謙 / 天外來物 / 天外來物",
+  "ms": 257212
+ },
+ {
+  "id": "s041",
+  "title": "刚刚好",
+  "aliases": [
+   "剛剛好"
+  ],
+  "artist": "薛之谦",
+  "album": "初學者",
+  "year": "2016",
+  "file": "audio/s041.m4a",
+  "bytes": 375168,
+  "matched": "薛之謙 / 剛剛好 / 初學者",
+  "ms": 250482
+ },
+ {
+  "id": "s042",
+  "title": "年少有为",
+  "aliases": [
+   "年少有為"
+  ],
+  "artist": "李荣浩",
+  "album": "年少有為 - Single",
+  "year": "2018",
+  "file": "audio/s042.m4a",
+  "bytes": 374058,
+  "matched": "李榮浩 / 年少有為 / 年少有為 - Single",
+  "ms": 279306
+ },
+ {
+  "id": "s043",
+  "title": "李白",
+  "aliases": [],
+  "artist": "李荣浩",
+  "album": "模特",
+  "year": "2013",
+  "file": "audio/s043.m4a",
+  "bytes": 376192,
+  "matched": "李榮浩 / 李白 / 模特",
+  "ms": 273442
+ },
+ {
+  "id": "s044",
+  "title": "消愁",
+  "aliases": [],
+  "artist": "毛不易",
+  "album": "平凡的一天",
+  "year": "2018",
+  "file": "audio/s044.m4a",
+  "bytes": 374059,
+  "matched": "毛不易 / 消愁 / 平凡的一天",
+  "ms": 261347
+ },
+ {
+  "id": "s045",
+  "title": "像我这样的人",
+  "aliases": [
+   "像我這樣的人"
+  ],
+  "artist": "毛不易",
+  "album": "平凡的一天",
+  "year": "2018",
+  "file": "audio/s045.m4a",
+  "bytes": 373477,
+  "matched": "毛不易 / 像我這樣的人 / 平凡的一天",
+  "ms": 207467
+ },
+ {
+  "id": "s046",
+  "title": "平凡的一天",
+  "aliases": [],
+  "artist": "毛不易",
+  "album": "平凡的一天",
+  "year": "2018",
+  "file": "audio/s046.m4a",
+  "bytes": 373975,
+  "matched": "毛不易 / 平凡的一天 / 平凡的一天",
+  "ms": 276773
+ },
+ {
+  "id": "s047",
+  "title": "起风了",
+  "aliases": [
+   "起風了"
+  ],
+  "artist": "周深",
+  "album": "起風了 - Single",
+  "year": "2020",
+  "file": "audio/s047.m4a",
+  "bytes": 374036,
+  "matched": "周深 / 起風了 / 起風了 - Single",
+  "ms": 323796
+ },
+ {
+  "id": "s048",
+  "title": "光亮",
+  "aliases": [
+   "光亮 (大型紀錄片《紫禁城》主題歌)"
+  ],
+  "artist": "周深",
+  "album": "光亮 (大型紀錄片《紫禁城》主題歌) - Single",
+  "year": "2021",
+  "file": "audio/s048.m4a",
+  "bytes": 373059,
+  "matched": "周深 / 光亮 (大型紀錄片《紫禁城》主題歌) / 光亮 (大型紀錄片《紫禁城》主題歌) - Single",
+  "ms": 288858
+ },
+ {
+  "id": "s049",
+  "title": "有何不可",
+  "aliases": [],
+  "artist": "许嵩",
+  "album": "自定義",
+  "year": "2006",
+  "file": "audio/s049.m4a",
+  "bytes": 382295,
+  "matched": "許嵩 / 有何不可 / 自定義",
+  "ms": 240039
+ },
+ {
+  "id": "s050",
+  "title": "素颜",
+  "aliases": [
+   "素顏",
+   "素顏 (with 何曼婷)"
+  ],
+  "artist": "许嵩",
+  "album": "素顏 - Single",
+  "year": "2010",
+  "file": "audio/s050.m4a",
+  "bytes": 378280,
+  "matched": "許嵩 / 素顏 (with 何曼婷) / 素顏 - Single",
+  "ms": 238608
+ },
+ {
+  "id": "s051",
+  "title": "断桥残雪",
+  "aliases": [
+   "斷橋殘雪"
+  ],
+  "artist": "许嵩",
+  "album": "許嵩單曲合輯",
+  "year": "2007",
+  "file": "audio/s051.m4a",
+  "bytes": 378080,
+  "matched": "許嵩 / 斷橋殘雪 / 許嵩單曲合輯",
+  "ms": 227109
+ },
+ {
+  "id": "s052",
+  "title": "一笑倾城",
+  "aliases": [
+   "一笑傾城",
+   "一笑傾城 (《微微一笑很傾城》電視劇片頭曲)"
+  ],
+  "artist": "汪苏泷",
+  "album": "一笑傾城 (《微微一笑很傾城》電視劇片頭曲) - Single",
+  "year": "2016",
+  "file": "audio/s052.m4a",
+  "bytes": 374985,
+  "matched": "汪蘇瀧 / 一笑傾城 (《微微一笑很傾城》電視劇片頭曲) / 一笑傾城 (《微微一笑很傾城》電視劇片頭曲) - Single",
+  "ms": 231910
+ },
+ {
+  "id": "s053",
+  "title": "万有引力",
+  "aliases": [
+   "萬有引力"
+  ],
+  "artist": "汪苏泷",
+  "album": "萬有引力",
+  "year": "2012",
+  "file": "audio/s053.m4a",
+  "bytes": 376979,
+  "matched": "汪蘇瀧 / 萬有引力 / 萬有引力",
+  "ms": 245650
+ },
+ {
+  "id": "s054",
+  "title": "遇见",
+  "aliases": [
+   "遇見"
+  ],
+  "artist": "孙燕姿",
+  "album": "2 Her",
+  "year": "2003",
+  "file": "audio/s054.m4a",
+  "bytes": 375332,
+  "matched": "孫燕姿 / 遇見 / 2 Her",
+  "ms": 209760
+ },
+ {
+  "id": "s055",
+  "title": "日不落",
+  "aliases": [],
+  "artist": "蔡依林",
+  "album": "特務J",
+  "year": "2007",
+  "file": "audio/s055.m4a",
+  "bytes": 374325,
+  "matched": "JOLIN蔡依林 / 日不落 / 特務J",
+  "ms": 226773
+ },
+ {
+  "id": "s056",
+  "title": "说爱你",
+  "aliases": [
+   "說愛你"
+  ],
+  "artist": "蔡依林",
+  "album": "人海中遇見你-最佳婚禮歌曲",
+  "year": "2003",
+  "file": "audio/s056.m4a",
+  "bytes": 377359,
+  "matched": "JOLIN蔡依林 / 說愛你 / 人海中遇見你-最佳婚禮歌曲",
+  "ms": 225440
+ },
+ {
+  "id": "s057",
+  "title": "小幸运",
+  "aliases": [
+   "小幸運",
+   "小幸運 (電影《我的少女時代》主題曲)"
+  ],
+  "artist": "田馥甄",
+  "album": "小幸運 (電影《我的少女時代》主題曲) - Single",
+  "year": "2015",
+  "file": "audio/s057.m4a",
+  "bytes": 373073,
+  "matched": "田馥甄 / 小幸運 (電影《我的少女時代》主題曲) / 小幸運 (電影《我的少女時代》主題曲) - Single",
+  "ms": 265522
+ },
+ {
+  "id": "s058",
+  "title": "寂寞寂寞就好",
+  "aliases": [],
+  "artist": "田馥甄",
+  "album": "我愛幸運七 (電視原聲帶) - EP",
+  "year": "2010",
+  "file": "audio/s058.m4a",
+  "bytes": 373543,
+  "matched": "田馥甄 / 寂寞寂寞就好 / 我愛幸運七 (電視原聲帶) - EP",
+  "ms": 275120
+ },
+ {
+  "id": "s059",
+  "title": "隐形的翅膀",
+  "aliases": [
+   "隱形的翅膀"
+  ],
+  "artist": "张韶涵",
+  "album": "潘朵拉",
+  "year": "2006",
+  "file": "audio/s059.m4a",
+  "bytes": 376236,
+  "matched": "張韶涵 / 隱形的翅膀 / 潘朵拉",
+  "ms": 224080
+ },
+ {
+  "id": "s060",
+  "title": "欧若拉",
+  "aliases": [
+   "歐若拉"
+  ],
+  "artist": "张韶涵",
+  "album": "歐若拉",
+  "year": "2004",
+  "file": "audio/s060.m4a",
+  "bytes": 374555,
+  "matched": "張韶涵 / 歐若拉 / 歐若拉",
+  "ms": 259160
+ },
+ {
+  "id": "s061",
+  "title": "可惜不是你",
+  "aliases": [],
+  "artist": "梁静茹",
+  "album": "絲路",
+  "year": "2005",
+  "file": "audio/s061.m4a",
+  "bytes": 374773,
+  "matched": "梁靜茹 / 可惜不是你 / 絲路",
+  "ms": 285827
+ },
+ {
+  "id": "s062",
+  "title": "勇气",
+  "aliases": [
+   "勇氣"
+  ],
+  "artist": "梁静茹",
+  "album": "勇氣",
+  "year": "2000",
+  "file": "audio/s062.m4a",
+  "bytes": 373962,
+  "matched": "梁靜茹 / 勇氣 / 勇氣",
+  "ms": 239293
+ },
+ {
+  "id": "s063",
+  "title": "宁夏",
+  "aliases": [
+   "寧夏"
+  ],
+  "artist": "梁静茹",
+  "album": "燕尾蝶<下定愛的決心>",
+  "year": "2004",
+  "file": "audio/s063.m4a",
+  "bytes": 373465,
+  "matched": "梁靜茹 / 寧夏 / 燕尾蝶<下定愛的決心>",
+  "ms": 209600
+ },
+ {
+  "id": "s064",
+  "title": "说谎",
+  "aliases": [
+   "說謊"
+  ],
+  "artist": "林宥嘉",
+  "album": "感官/世界",
+  "year": "2009",
+  "file": "audio/s064.m4a",
+  "bytes": 373719,
+  "matched": "林宥嘉 / 說謊 / 感官/世界",
+  "ms": 264160
+ },
+ {
+  "id": "s065",
+  "title": "残酷月光",
+  "aliases": [
+   "殘酷月光"
+  ],
+  "artist": "林宥嘉",
+  "album": "神秘嘉賓 (Mystery)",
+  "year": "2008",
+  "file": "audio/s065.m4a",
+  "bytes": 374946,
+  "matched": "林宥嘉 / 殘酷月光 / 神秘嘉賓 (Mystery)",
+  "ms": 269400
+ },
+ {
+  "id": "s066",
+  "title": "我好想你",
+  "aliases": [],
+  "artist": "苏打绿",
+  "album": "秋:故事",
+  "year": "2013",
+  "file": "audio/s066.m4a",
+  "bytes": 374869,
+  "matched": "蘇打綠 / 我好想你 / 秋:故事",
+  "ms": 326949
+ },
+ {
+  "id": "s067",
+  "title": "那些花儿",
+  "aliases": [
+   "那些花兒"
+  ],
+  "artist": "朴树",
+  "album": "我去2000年",
+  "year": "1999",
+  "file": "audio/s067.m4a",
+  "bytes": 373898,
+  "matched": "朴樹 / 那些花兒 / 我去2000年",
+  "ms": 294627
+ },
+ {
+  "id": "s068",
+  "title": "成都",
+  "aliases": [],
+  "artist": "赵雷",
+  "album": "無法長大",
+  "year": "2016",
+  "file": "audio/s068.m4a",
+  "bytes": 374717,
+  "matched": "趙雷 / 成都 / 無法長大",
+  "ms": 328020
+ },
+ {
+  "id": "s069",
+  "title": "夜空中最亮的星",
+  "aliases": [],
+  "artist": "逃跑计划",
+  "album": "世界",
+  "year": "2012",
+  "file": "audio/s069.m4a",
+  "bytes": 374684,
+  "matched": "逃跑計劃 / 夜空中最亮的星 / 世界",
+  "ms": 252253
+ },
+ {
+  "id": "s070",
+  "title": "演员",
+  "aliases": [
+   "演員"
+  ],
+  "artist": "薛之谦",
+  "album": "紳士 - Single",
+  "year": "2015",
+  "file": "audio/s070.m4a",
+  "bytes": 376884,
+  "matched": "薛之謙 / 演員 / 紳士 - Single",
+  "ms": 261250
+ },
+ {
+  "id": "s071",
+  "title": "模特",
+  "aliases": [],
+  "artist": "李荣浩",
+  "album": "模特",
+  "year": "2013",
+  "file": "audio/s071.m4a",
+  "bytes": 374353,
+  "matched": "李榮浩 / 模特 / 模特",
+  "ms": 306240
+ },
+ {
+  "id": "s072",
+  "title": "大鱼",
+  "aliases": [
+   "大魚"
+  ],
+  "artist": "周深",
+  "album": "深的深",
+  "year": "2017",
+  "file": "audio/s072.m4a",
+  "bytes": 373690,
+  "matched": "周深 / 大魚 / 深的深",
+  "ms": 317597
+ },
+ {
+  "id": "s073",
+  "title": "天黑黑",
+  "aliases": [],
+  "artist": "孙燕姿",
+  "album": "這一刻",
+  "year": "2000",
+  "file": "audio/s073.m4a",
+  "bytes": 375069,
+  "matched": "孫燕姿 / 天黑黑 / 這一刻",
+  "ms": 236160
+ },
+ {
+  "id": "s074",
+  "title": "绿光",
+  "aliases": [
+   "綠光",
+   "綠光 (Remastered)"
+  ],
+  "artist": "孙燕姿",
+  "album": "風箏 (Remastered)",
+  "year": "2001",
+  "file": "audio/s074.m4a",
+  "bytes": 375428,
+  "matched": "孫燕姿 / 綠光 (Remastered) / 風箏 (Remastered)",
+  "ms": 194627
+ },
+ {
+  "id": "s075",
+  "title": "我怀念的",
+  "aliases": [
+   "我懷念的"
+  ],
+  "artist": "孙燕姿",
+  "album": "逆光",
+  "year": "2007",
+  "file": "audio/s075.m4a",
+  "bytes": 375009,
+  "matched": "孫燕姿 / 我懷念的 / 逆光",
+  "ms": 289067
+ },
+ {
+  "id": "s076",
+  "title": "倒带",
+  "aliases": [
+   "倒帶"
+  ],
+  "artist": "蔡依林",
+  "album": "城堡",
+  "year": "2004",
+  "file": "audio/s076.m4a",
+  "bytes": 373511,
+  "matched": "JOLIN蔡依林 / 倒帶 / 城堡",
+  "ms": 265967
+ },
+ {
+  "id": "s077",
+  "title": "布拉格广场",
+  "aliases": [
+   "布拉格廣場",
+   "布拉格廣場 (劇集《Hi 上班女郎》插曲)"
+  ],
+  "artist": "蔡依林",
+  "album": "全民發燒偶像劇冠軍主題曲 Top 32",
+  "year": "2003",
+  "file": "audio/s077.m4a",
+  "bytes": 378513,
+  "matched": "JOLIN蔡依林 / 布拉格廣場 (劇集《Hi 上班女郎》插曲) / 全民發燒偶像劇冠軍主題曲 Top 32",
+  "ms": 292213
+ },
+ {
+  "id": "s078",
+  "title": "大城小爱",
+  "aliases": [
+   "大城小愛"
+  ],
+  "artist": "王力宏",
+  "album": "蓋世英雄",
+  "year": "2005",
+  "file": "audio/s078.m4a",
+  "bytes": 375230,
+  "matched": "王力宏 / 大城小愛 / 蓋世英雄",
+  "ms": 224960
+ },
+ {
+  "id": "s079",
+  "title": "唯一",
+  "aliases": [],
+  "artist": "王力宏",
+  "album": "The Only One",
+  "year": "2001",
+  "file": "audio/s079.m4a",
+  "bytes": 373704,
+  "matched": "王力宏 / 唯一 / The Only One",
+  "ms": 262013
+ },
+ {
+  "id": "s080",
+  "title": "花田错",
+  "aliases": [
+   "花田錯"
+  ],
+  "artist": "王力宏",
+  "album": "蓋世英雄",
+  "year": "2005",
+  "file": "audio/s080.m4a",
+  "bytes": 375799,
+  "matched": "王力宏 / 花田錯 / 蓋世英雄",
+  "ms": 227960
+ },
+ {
+  "id": "s081",
+  "title": "爱你",
+  "aliases": [
+   "愛你"
+  ],
+  "artist": "王心凌",
+  "album": "愛你",
+  "year": "2004",
+  "file": "audio/s081.m4a",
+  "bytes": 378924,
+  "matched": "王心凌 / 愛你 / 愛你",
+  "ms": 219627
+ },
+ {
+  "id": "s082",
+  "title": "睫毛弯弯",
+  "aliases": [
+   "睫毛彎彎"
+  ],
+  "artist": "王心凌",
+  "album": "Cyndi with u",
+  "year": "2005",
+  "file": "audio/s082.m4a",
+  "bytes": 381394,
+  "matched": "王心凌 / 睫毛彎彎 / Cyndi with u",
+  "ms": 244933
+ },
+ {
+  "id": "s083",
+  "title": "彩虹的微笑",
+  "aliases": [
+   "彩虹的微笑 (電視劇《微笑pasta》主題曲)"
+  ],
+  "artist": "王心凌",
+  "album": "《微笑pasta》電視原聲帶 - Single",
+  "year": "2006",
+  "file": "audio/s083.m4a",
+  "bytes": 373797,
+  "matched": "王心凌 / 彩虹的微笑 (電視劇《微笑pasta》主題曲) / 《微笑pasta》電視原聲帶 - Single",
+  "ms": 170667
+ },
+ {
+  "id": "s084",
+  "title": "逆战",
+  "aliases": [
+   "逆戰"
+  ],
+  "artist": "张杰",
+  "album": "聽!我們的歌",
+  "year": "2020",
+  "file": "audio/s084.m4a",
+  "bytes": 373013,
+  "matched": "張杰 / 逆戰 / 聽!我們的歌",
+  "ms": 230158
+ },
+ {
+  "id": "s085",
+  "title": "天下",
+  "aliases": [],
+  "artist": "张杰",
+  "album": "明天過後",
+  "year": "2008",
+  "file": "audio/s085.m4a",
+  "bytes": 374481,
+  "matched": "張杰 / 天下 / 明天過後",
+  "ms": 219093
+ },
+ {
+  "id": "s086",
+  "title": "小情歌",
+  "aliases": [],
+  "artist": "苏打绿",
+  "album": "小宇宙",
+  "year": "2006",
+  "file": "audio/s086.m4a",
+  "bytes": 375588,
+  "matched": "蘇打綠 / 小情歌 / 小宇宙",
+  "ms": 273573
+ },
+ {
+  "id": "s087",
+  "title": "平凡之路",
+  "aliases": [],
+  "artist": "朴树",
+  "album": "獵戶星座",
+  "year": "2017",
+  "file": "audio/s087.m4a",
+  "bytes": 373964,
+  "matched": "朴樹 / 平凡之路 / 獵戶星座",
+  "ms": 301000
+ },
+ {
+  "id": "s088",
+  "title": "爱人错过",
+  "aliases": [
+   "愛人錯過"
+  ],
+  "artist": "告五人",
+  "album": "我肯定在幾百年前就說過愛你",
+  "year": "2019",
+  "file": "audio/s088.m4a",
+  "bytes": 374410,
+  "matched": "告五人 / 愛人錯過 / 我肯定在幾百年前就說過愛你",
+  "ms": 292075
+ },
+ {
+  "id": "s089",
+  "title": "好想爱这个世界啊",
+  "aliases": [
+   "好想愛這個世界啊"
+  ],
+  "artist": "华晨宇",
+  "album": "新世界",
+  "year": "2019",
+  "file": "audio/s089.m4a",
+  "bytes": 373567,
+  "matched": "華晨宇 / 好想愛這個世界啊 / 新世界",
+  "ms": 258834
+ },
+ {
+  "id": "s090",
+  "title": "红色高跟鞋",
+  "aliases": [
+   "紅色高跟鞋"
+  ],
+  "artist": "蔡健雅",
+  "album": "若你碰到他",
+  "year": "2009",
+  "file": "audio/s090.m4a",
+  "bytes": 375607,
+  "matched": "蔡健雅 / 紅色高跟鞋 / 若你碰到他",
+  "ms": 206587
+ },
+ {
+  "id": "s091",
+  "title": "达尔文",
+  "aliases": [
+   "達爾文"
+  ],
+  "artist": "蔡健雅",
+  "album": "Goodbye & Hello",
+  "year": "2007",
+  "file": "audio/s091.m4a",
+  "bytes": 375339,
+  "matched": "蔡健雅 / 達爾文 / Goodbye & Hello",
+  "ms": 265107
+ },
+ {
+  "id": "s092",
+  "title": "凉凉",
+  "aliases": [
+   "涼涼"
+  ],
+  "artist": "张碧晨",
+  "album": "電視劇《三生三世十里桃花》原聲帶",
+  "year": "2017",
+  "file": "audio/s092.m4a",
+  "bytes": 373795,
+  "matched": "楊宗緯 / 凉凉 (with 張碧晨) / 電視劇《三生三世十里桃花》原聲帶",
+  "ms": 333333
+ },
+ {
+  "id": "s093",
+  "title": "爱很简单",
+  "aliases": [
+   "愛, 很簡單",
+   "愛很簡單"
+  ],
+  "artist": "陶喆",
+  "album": "陶喆同名專輯",
+  "year": "1997",
+  "file": "audio/s093.m4a",
+  "bytes": 373638,
+  "matched": "陶喆 / 愛, 很簡單 / 陶喆同名專輯",
+  "ms": 269533
+ },
+ {
+  "id": "s094",
+  "title": "小镇姑娘",
+  "aliases": [
+   "小鎮姑娘"
+  ],
+  "artist": "陶喆",
+  "album": "I'm O.K.",
+  "year": "1999",
+  "file": "audio/s094.m4a",
+  "bytes": 375600,
+  "matched": "陶喆 / 小鎮姑娘 / I'm O.K.",
+  "ms": 295667
+ },
+ {
+  "id": "s095",
+  "title": "红豆",
+  "aliases": [
+   "紅豆"
+  ],
+  "artist": "王菲",
+  "album": "唱遊",
+  "year": "1998",
+  "file": "audio/s095.m4a",
+  "bytes": 374170,
+  "matched": "王菲 / 紅豆 / 唱遊",
+  "ms": 256027
+ },
+ {
+  "id": "s096",
+  "title": "匆匆那年",
+  "aliases": [],
+  "artist": "王菲",
+  "album": "匆匆那年 - Single",
+  "year": "2014",
+  "file": "audio/s096.m4a",
+  "bytes": 373458,
+  "matched": "王菲 / 匆匆那年 / 匆匆那年 - Single",
+  "ms": 241000
+ },
+ {
+  "id": "s097",
+  "title": "烟火里的尘埃",
+  "aliases": [
+   "煙火裡的塵埃"
+  ],
+  "artist": "华晨宇",
+  "album": "卡西莫多的禮物",
+  "year": "2014",
+  "file": "audio/s097.m4a",
+  "bytes": 372984,
+  "matched": "華晨宇 / 煙火裡的塵埃 / 卡西莫多的禮物",
+  "ms": 321720
+ }
+]
